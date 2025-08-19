@@ -2,7 +2,7 @@
 
 A Terraform module for creating EC2 instances with integration tests.
 
-## Usage 1
+## Usage 12
 
 ```hcl
 module "ec2_instances" {
